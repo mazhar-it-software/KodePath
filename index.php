@@ -327,6 +327,7 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
 
 <div>
   <h3>Legal</h3>
+  <p><a href="/privacy-policy.html">Privacy Policy</a><br><a href="/terms-of-service.html">Terms of Service</a></p>
   <p>
     <a href="/amazon-affiliate-disclosure.html">
       Amazon Affiliate Disclosure
