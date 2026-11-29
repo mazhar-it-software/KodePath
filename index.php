@@ -392,6 +392,6 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
 })();
 </script>
 <script src="/assets/kp-chat.js" defer></script>
-<script>if(navigator.sendBeacon){navigator.sendBeacon('/api/view.php',new URLSearchParams({path:location.pathname,referrer:document.referrer}));}</script>
+<script>if(navigator.sendBeacon){navigator.sendBeacon('/api/view.php',new URLSearchParams({path:location.pathname,referrer:document.referrer,utm_source:new URLSearchParams(location.search).get('utm_source')||'',utm_medium:new URLSearchParams(location.search).get('utm_medium')||'',utm_campaign:new URLSearchParams(location.search).get('utm_campaign')||'',paid:new URLSearchParams(location.search).has('gclid')?'1':''}));}</script>
 </body>
 </html>
