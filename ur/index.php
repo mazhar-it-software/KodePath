@@ -78,7 +78,7 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="<?= $slides[0][2] ?>" fetchpriority="high">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"KodePath Technologies","url":"<?= $base ?>","email":"support@kodepath.online","telephone":"+971551746782","address":{"@type":"PostalAddress","streetAddress":"Business Bay","addressLocality":"Dubai","addressCountry":"AE"},"description":"Web development, mobile apps, SEO, branding, IT support and cybersecurity."}
+{"@context":"https://schema.org","@type":"Organization","@id":"https://kodepath.online/#business","sameAs":["https://www.google.com/maps?cid=12960679191329898663"],"name":"KodePath","alternateName":"KodePath Technologies","url":"<?= $base ?>","email":"support@kodepath.online","telephone":"+971551746782","areaServed":[{"@type":"Country","name":"United Arab Emirates"},{"@type":"Country","name":"United States"}],"description":"Web development, mobile apps, SEO, branding, IT support and cybersecurity."}
 </script>
 <script type="application/ld+json">
 <?= json_encode(['@context'=>'https://schema.org','@type'=>'FAQPage','mainEntity'=>array_map(fn($q)=>['@type'=>'Question','name'=>$q[0],'acceptedAnswer'=>['@type'=>'Answer','text'=>$q[1]]],$faq)], JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE) ?>
@@ -285,7 +285,7 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
   <div>
    <div class="sec-head" style="margin-bottom:0"><h2>ہمیں بتائیں آپ کو کیا چاہیے</h2><p>ہم جلدی واضح منصوبہ اور قیمت کے ساتھ جواب دیتے ہیں۔</p></div>
    <ul>
-    <li><b>پتہ</b>KodePath Technologies، بزنس بے، دبئی، متحدہ عرب امارات</li>
+    <li><b>خدمات کا علاقہ</b>متحدہ عرب امارات اور بین الاقوامی آن لائن خدمات</li>
     <li><b>واٹس ایپ</b><a href="https://wa.me/971551746782" dir="ltr">+971 55 1746782</a></li>
     <li><b>ای میل</b><a href="mailto:support@kodepath.online">support@kodepath.online</a></li>
    </ul>
@@ -305,7 +305,7 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
  <div class="wrap">
   <div class="cols">
    <div><h3>KodePath</h3><p>دبئی کی ٹیکنالوجی کمپنی جو امارات اور امریکہ کے کاروباروں کے لیے ویب سائٹس، ایپس، برانڈز اور آئی ٹی سسٹمز بناتی ہے۔</p></div>
-   <div><h3>رابطہ</h3><p>بزنس بے، دبئی، امارات<br><a href="https://wa.me/971551746782">+971 55 1746782</a><br>support@kodepath.online</p></div>
+   <div><h3>رابطہ</h3><p>متحدہ عرب امارات<br><a href="https://wa.me/971551746782">+971 55 1746782</a><br>support@kodepath.online<br><a href="https://www.google.com/maps?cid=12960679191329898663" target="_blank" rel="noopener noreferrer">Google Maps · KodePath</a></p></div>
    <div><h3>مقبول خدمات</h3><p><a href="webservices.html">ویب سائٹ ڈویلپمنٹ</a><br><a href="mobileappdevelopmentservices.html">موبائل ایپ ڈویلپمنٹ</a><br><a href="ITsupportservices.html">آئی ٹی سپورٹ</a></p></div>
   </div>
   <p class="copy">&copy; <?= date('Y') ?> KodePath. جملہ حقوق محفوظ ہیں۔</p>
