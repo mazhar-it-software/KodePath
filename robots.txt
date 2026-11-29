@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /send_email.php
+Disallow: /contact.php
+
+Sitemap: https://kodepath.online/sitemap.xml
