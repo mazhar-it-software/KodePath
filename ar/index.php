@@ -64,7 +64,7 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تطوير المواقع والتطبيقات والدعم الفني في دبي وأمريكا | KodePath</title>
+<title>تطوير المواقع والتطبيقات في دبي وأمريكا | KodePath</title>
 <meta name="description" content="تبني KodePath المواقع وتطبيقات الجوال وأنظمة PHP المخصصة، وتقدّم الهوية والمحتوى والدعم الفني والأمن السيبراني للشركات الصغيرة في الإمارات وأمريكا.">
 <meta name="keywords" content="web development Dubai, mobile app development, SEO services, digital marketing, brand identity, IT support, cybersecurity, PHP MySQL, KodePath">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -79,7 +79,7 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AE">
 <meta property="og:site_name" content="KodePath">
-<meta property="og:title" content="تطوير المواقع والتطبيقات والدعم الفني في دبي | KodePath">
+<meta property="og:title" content="تطوير المواقع والتطبيقات في دبي وأمريكا | KodePath">
 <meta property="og:description" content="مواقع وتطبيقات وSEO وهوية ودعم فني لتنمية عملك.">
 <meta property="og:url" content="<?= $canonical ?>">
 <meta property="og:image" content="<?= $base ?>/img/art/og-image.png">
