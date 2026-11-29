@@ -54,8 +54,8 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ദുബായിലും യുഎസിലും വെബ്സൈറ്റ്, മൊബൈൽ ആപ്പ്, ഐടി സേവനങ്ങൾ | KodePath</title>
-<meta name="description" content="KodePath വെബ്സൈറ്റുകൾ, മൊബൈൽ ആപ്പുകൾ, കസ്റ്റം PHP സിസ്റ്റങ്ങൾ എന്നിവ നിർമ്മിക്കുകയും യുഎഇയിലെയും യുഎസിലെയും ചെറുകിട ബിസിനസ്സുകൾക്ക് ബ്രാൻഡിംഗ്, SEO, ഐടി സപ്പോർട്ട്, സൈബർ സുരക്ഷ നൽകുകയും ചെയ്യുന്നു.">
+<title>വെബ്സൈറ്റ്, ആപ്പ്, ഐടി സേവനങ്ങൾ | KodePath</title>
+<meta name="description" content="യുഎഇയിലും യുഎസിലും ബിസിനസ്സുകൾക്കായി വെബ്സൈറ്റുകൾ, മൊബൈൽ ആപ്പുകൾ, PHP സിസ്റ്റങ്ങൾ, ഐടി സേവനങ്ങൾ.">
 <meta name="keywords" content="web development Dubai, mobile app development, SEO services, digital marketing, brand identity, IT support, cybersecurity, PHP MySQL, KodePath">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0b1d33">
@@ -69,8 +69,8 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ml_IN">
 <meta property="og:site_name" content="KodePath">
-<meta property="og:title" content="വെബ്സൈറ്റ്, മൊബൈൽ ആപ്പ്, ഐടി സേവനങ്ങൾ | KodePath">
-<meta property="og:description" content="വെബ്സൈറ്റുകൾ, ആപ്പുകൾ, SEO, ബ്രാൻഡിംഗ്, ഐടി സപ്പോർട്ട് — നിങ്ങളുടെ ബിസിനസ് വളർത്താൻ.">
+<meta property="og:title" content="വെബ്സൈറ്റ്, ആപ്പ്, ഐടി സേവനങ്ങൾ | KodePath">
+<meta property="og:description" content="യുഎഇയിലും യുഎസിലും ബിസിനസ്സുകൾക്കായി വെബ്സൈറ്റുകൾ, മൊബൈൽ ആപ്പുകൾ, PHP സിസ്റ്റങ്ങൾ, ഐടി സേവനങ്ങൾ.">
 <meta property="og:url" content="<?= $canonical ?>">
 <meta property="og:image" content="<?= $base ?>/img/art/og-image.png">
 <meta property="og:image:width" content="1200">
