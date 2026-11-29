@@ -1,11 +1,11 @@
 <?php
 $base = 'https://kodepath.online';
-$path = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
-$canonical = $base . htmlspecialchars($path, ENT_QUOTES);
+$canonical = $base . '/';
 
 // img = background image for the card (set to null for a plain gradient). Swap in any image you like.
 $services = [
  ['Website Development','webservices.html','WordPress, Shopify and Wix sites that look sharp, load fast and turn visitors into customers.','img/art/card-web.jpg'],
+ ['SEO Services','seo-services.html','Technical SEO, content optimisation and search visibility for businesses.','img/art/card-seo.jpg'],
  ['Brand Identity','brandservices.html','Logo, colours, voice and guidelines that make your business instantly recognisable.','img/art/card-brand.jpg'],
  ['Content Writing','contentservices.html','Blog posts, web copy and marketing content written to rank and to persuade.','img/art/card-content.jpg'],
  ['Social Media Marketing','socialmediaservices.html','Content, community management and targeted ads that grow your audience and engagement.','img/art/card-social.jpg'],
@@ -21,7 +21,7 @@ $services = [
 $slides = [
  ['Website & Web App Development in Dubai','Fast, mobile-friendly websites, online shops and custom web apps for businesses in the UAE and USA.','img/art/hero-web.jpg','webservices.html','web development services'],
  ['Mobile App Development','Fast, intuitive iOS, Android and cross-platform apps your users will keep.','img/art/hero-mobile.jpg','mobileappdevelopmentservices.html','mobile app services'],
- ['SEO & Digital Marketing','Get found, attract the right traffic and turn it into sustainable growth.','img/art/hero-seo.jpg','socialmediaservices.html','SEO and marketing services'],
+ ['SEO & Digital Marketing','Get found, attract the right traffic and turn it into sustainable growth.','img/art/hero-seo.jpg','seo-services.html','SEO and marketing services'],
  ['IT Support','Network setup, maintenance and round-the-clock support that keeps you running.','img/art/hero-it.jpg','ITsupportservices.html','IT support services'],
  ['Brand Identity','A distinctive voice and look that your audience remembers.','img/art/hero-brand.jpg','brandservices.html','branding services'],
 ];
@@ -56,6 +56,7 @@ $faq = [
  ['Who owns the website and its content?','You do. We hand over what we build for you, and we explain hosting, domain and access details clearly.'],
  ['Can you manage my social media accounts?','Yes. We create content, schedule posts, manage your pages and run targeted ads to grow your audience.'],
  ['Do you work with clients outside Dubai?','Yes. Most work can be done remotely, and we communicate through WhatsApp, email and calls.'],
+ ['Where can I find KodePath on Google?','Visit the KodePath Google Business Profile using the Google Maps link in our contact section. You can also contact us directly for website development, SEO and IT services.'],
 ];
 $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 ?>
@@ -64,8 +65,8 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Web, Mobile App &amp; IT Services in Dubai &amp; USA | KodePath</title>
-<meta name="description" content="KodePath builds websites, mobile apps and custom PHP systems, and provides branding, SEO content, IT support and cybersecurity for small businesses in the UAE and USA.">
+<title>Web Development &amp; IT Services Dubai | KodePath</title>
+<meta name="description" content="KodePath builds websites, mobile apps and PHP systems, with SEO, branding and IT support for businesses in Dubai, the UAE and USA.">
 <meta name="keywords" content="web development Dubai, mobile app development, SEO services, digital marketing, brand identity, IT support, cybersecurity, PHP MySQL, KodePath">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0b1d33">
@@ -79,8 +80,8 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <link rel="alternate" hreflang="x-default" href="https://kodepath.online/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KodePath">
-<meta property="og:title" content="KodePath | Web, Mobile App, SEO &amp; IT Services in Dubai">
-<meta property="og:description" content="Websites, apps, SEO, branding and IT support that help your business grow.">
+<meta property="og:title" content="Web Development &amp; IT Services Dubai | KodePath">
+<meta property="og:description" content="KodePath builds websites, mobile apps and PHP systems, with SEO, branding and IT support for businesses in Dubai, the UAE and USA.">
 <meta property="og:url" content="<?= $canonical ?>">
 <meta property="og:image" content="<?= $base ?>/img/art/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -88,7 +89,7 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="<?= $slides[0][2] ?>" fetchpriority="high">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"KodePath Technologies","url":"<?= $base ?>","email":"support@kodepath.online","telephone":"+971551746782","address":{"@type":"PostalAddress","streetAddress":"Business Bay","addressLocality":"Dubai","addressCountry":"AE"},"description":"Web development, mobile apps, SEO, branding, IT support and cybersecurity."}
+{"@context":"https://schema.org","@type":"Organization","@id":"https://kodepath.online/#business","sameAs":["https://www.google.com/maps?cid=12960679191329898663"],"name":"KodePath","alternateName":"KodePath Technologies","url":"<?= $base ?>","email":"support@kodepath.online","telephone":"+971551746782","areaServed":[{"@type":"Country","name":"United Arab Emirates"},{"@type":"Country","name":"United States"}],"description":"Web development, mobile apps, SEO, branding, IT support and cybersecurity."}
 </script>
 <script type="application/ld+json">
 <?= json_encode(['@context'=>'https://schema.org','@type'=>'FAQPage','mainEntity'=>array_map(fn($q)=>['@type'=>'Question','name'=>$q[0],'acceptedAnswer'=>['@type'=>'Answer','text'=>$q[1]]],$faq)], JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE) ?>
@@ -292,7 +293,7 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
   <div>
    <div class="sec-head" style="margin-bottom:0"><h2>Tell us what you need</h2><p>We reply quickly with a clear plan and price.</p></div>
    <ul>
-    <li><b>Address</b>KodePath Technologies, Business Bay, Dubai, United Arab Emirates</li>
+    <li><b>Service coverage</b>UAE and remote international clients</li>
     <li><b>WhatsApp</b><a href="https://wa.me/971551746782">+971 55 1746782</a></li>
     <li><b>Email</b><a href="mailto:support@kodepath.online">support@kodepath.online</a></li>
    </ul>
@@ -312,7 +313,7 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
  <div class="wrap">
   <div class="cols">
    <div><h3>KodePath</h3><p>A Dubai tech company building software, brands and IT systems that help your business grow.</p></div>
-   <div><h3>Contact</h3><p>Business Bay, Dubai, UAE<br><a href="https://wa.me/971551746782">+971 55 1746782</a><br>support@kodepath.online</p></div>
+   <div><h3>Contact</h3><p>UAE · Remote services internationally<br><a href="https://wa.me/971551746782">+971 55 1746782</a><br>support@kodepath.online<br><a href="https://www.google.com/maps?cid=12960679191329898663" target="_blank" rel="noopener noreferrer">KodePath on Google Maps</a></p></div>
    
    
 <div>
@@ -364,7 +365,7 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
  function go(k){s[i].classList.remove('on');dt[i].classList.remove('on');i=(k+s.length)%s.length;
   var x=s[i];if(x.dataset.bg){x.style.backgroundImage="url('"+x.dataset.bg+"')";delete x.dataset.bg}
   x.classList.add('on');dt[i].classList.add('on')}
- function play(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(function(){go(i+1)},6000)}
+ function play(){clearInterval(t);/* Keep the hero stable; visitors can choose slides manually. */}
  dt.forEach(function(el,k){el.onclick=function(){go(k);play()}});play();
  // faq pages
  var fp=d.querySelectorAll('.fpage'),fd=d.querySelectorAll('.fdots button'),fi=0;
@@ -386,12 +387,12 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
   var g=d.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id=G-EY3EWHDF6M';d.head.appendChild(g);
   window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EY3EWHDF6M');
   var a=d.createElement('script');a.async=1;a.src='https://analytics.ahrefs.com/analytics.js';a.setAttribute('data-key','mJCSqnUxpyFaKVXgt+ymGw');d.head.appendChild(a);
-  window.Tawk_API=window.Tawk_API||{};window.Tawk_LoadStart=new Date();
-  var w=d.createElement('script');w.async=1;w.src='https://embed.tawk.to/683dcceeb22d89190f248984/1isomh1ed';w.charset='UTF-8';w.setAttribute('crossorigin','*');d.head.appendChild(w);
  }
  ['scroll','pointerdown','keydown'].forEach(function(ev){addEventListener(ev,late,{once:true,passive:true})});
  addEventListener('load',function(){setTimeout(late,3500)});
 })();
 </script>
+<script src="/assets/kp-chat.js" defer></script>
+<script>if(navigator.sendBeacon){navigator.sendBeacon('/api/view.php',new URLSearchParams({path:location.pathname,referrer:document.referrer,utm_source:new URLSearchParams(location.search).get('utm_source')||'',utm_medium:new URLSearchParams(location.search).get('utm_medium')||'',utm_campaign:new URLSearchParams(location.search).get('utm_campaign')||'',paid:new URLSearchParams(location.search).has('gclid')?'1':''}));}</script>
 </body>
 </html>

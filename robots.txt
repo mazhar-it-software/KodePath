@@ -2,5 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /send_email.php
 Disallow: /contact.php
+Disallow: /admin/
+Disallow: /api/
+Disallow: /preview/
 
 Sitemap: https://kodepath.online/sitemap.xml
