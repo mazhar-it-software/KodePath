@@ -8,5 +8,5 @@ $path=parse_url((string)($_POST['path']??''),PHP_URL_PATH);
 if(!is_string($path)||!str_starts_with($path,'/')||strlen($path)>512||str_starts_with($path,'/admin')){http_response_code(400);exit;}
 $ref=parse_url((string)($_POST['referrer']??''),PHP_URL_HOST);
 require dirname(__DIR__).'/admin/bootstrap.php';
-try{kp_db()->prepare('INSERT INTO page_views(path,referrer_host) VALUES (?,?)')->execute([$path,is_string($ref)?substr($ref,0,255):null]);$_SESSION['kp_view']=time();}catch(Throwable $e){http_response_code(503);exit;}
+try{$db=kp_db();$db->exec("CREATE TABLE IF NOT EXISTS visitor_activity (visitor_hash CHAR(64) PRIMARY KEY, first_seen DATETIME NOT NULL, last_seen DATETIME NOT NULL, device VARCHAR(20) NOT NULL, INDEX(last_seen))");$_SESSION['kp_visitor']??=bin2hex(random_bytes(32));$device=preg_match('/Mobile|Android|iPhone/i',$_SERVER['HTTP_USER_AGENT']??'')?'Mobile':'Desktop / other';$db->prepare("INSERT INTO visitor_activity VALUES (?,NOW(),NOW(),?) ON DUPLICATE KEY UPDATE last_seen=NOW(),device=VALUES(device)")->execute([hash('sha256',$_SESSION['kp_visitor']),$device]);$db->prepare('INSERT INTO page_views(path,referrer_host) VALUES (?,?)')->execute([$path,is_string($ref)?substr($ref,0,255):null]);$_SESSION['kp_view']=time();}catch(Throwable $e){http_response_code(503);exit;}
 http_response_code(204);
