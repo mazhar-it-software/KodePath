@@ -56,6 +56,7 @@ $faq = [
  ['Who owns the website and its content?','You do. We hand over what we build for you, and we explain hosting, domain and access details clearly.'],
  ['Can you manage my social media accounts?','Yes. We create content, schedule posts, manage your pages and run targeted ads to grow your audience.'],
  ['Do you work with clients outside Dubai?','Yes. Most work can be done remotely, and we communicate through WhatsApp, email and calls.'],
+ ['Where can I find KodePath on Google?','Visit the KodePath Google Business Profile using the Google Maps link in our contact section. You can also contact us directly for website development, SEO and IT services.'],
 ];
 $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 ?>
@@ -88,7 +89,7 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" as="image" href="<?= $slides[0][2] ?>" fetchpriority="high">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"KodePath Technologies","url":"<?= $base ?>","email":"support@kodepath.online","telephone":"+971551746782","address":{"@type":"PostalAddress","streetAddress":"Business Bay","addressLocality":"Dubai","addressCountry":"AE"},"description":"Web development, mobile apps, SEO, branding, IT support and cybersecurity."}
+{"@context":"https://schema.org","@type":"ProfessionalService","@id":"https://kodepath.online/#business","sameAs":["https://www.google.com/maps?cid=12960679191329898663"],"name":"KodePath","alternateName":"KodePath Technologies","url":"<?= $base ?>","email":"support@kodepath.online","telephone":"+971551746782","address":{"@type":"PostalAddress","streetAddress":"Business Bay","addressLocality":"Dubai","addressCountry":"AE"},"description":"Web development, mobile apps, SEO, branding, IT support and cybersecurity."}
 </script>
 <script type="application/ld+json">
 <?= json_encode(['@context'=>'https://schema.org','@type'=>'FAQPage','mainEntity'=>array_map(fn($q)=>['@type'=>'Question','name'=>$q[0],'acceptedAnswer'=>['@type'=>'Answer','text'=>$q[1]]],$faq)], JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE) ?>
@@ -312,7 +313,7 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
  <div class="wrap">
   <div class="cols">
    <div><h3>KodePath</h3><p>A Dubai tech company building software, brands and IT systems that help your business grow.</p></div>
-   <div><h3>Contact</h3><p>Business Bay, Dubai, UAE<br><a href="https://wa.me/971551746782">+971 55 1746782</a><br>support@kodepath.online</p></div>
+   <div><h3>Contact</h3><p>Business Bay, Dubai, UAE<br><a href="https://wa.me/971551746782">+971 55 1746782</a><br>support@kodepath.online<br><a href="https://www.google.com/maps?cid=12960679191329898663" target="_blank" rel="noopener noreferrer">KodePath on Google Maps</a></p></div>
    
    
 <div>
