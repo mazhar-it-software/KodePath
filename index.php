@@ -386,12 +386,12 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
   var g=d.createElement('script');g.async=1;g.src='https://www.googletagmanager.com/gtag/js?id=G-EY3EWHDF6M';d.head.appendChild(g);
   window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-EY3EWHDF6M');
   var a=d.createElement('script');a.async=1;a.src='https://analytics.ahrefs.com/analytics.js';a.setAttribute('data-key','mJCSqnUxpyFaKVXgt+ymGw');d.head.appendChild(a);
-  window.Tawk_API=window.Tawk_API||{};window.Tawk_LoadStart=new Date();
-  var w=d.createElement('script');w.async=1;w.src='https://embed.tawk.to/683dcceeb22d89190f248984/1isomh1ed';w.charset='UTF-8';w.setAttribute('crossorigin','*');d.head.appendChild(w);
  }
  ['scroll','pointerdown','keydown'].forEach(function(ev){addEventListener(ev,late,{once:true,passive:true})});
  addEventListener('load',function(){setTimeout(late,3500)});
 })();
 </script>
+<script src="/assets/kp-chat.js" defer></script>
+<script>if(navigator.sendBeacon){navigator.sendBeacon('/api/view.php',new URLSearchParams({path:location.pathname,referrer:document.referrer}));}</script>
 </body>
 </html>
