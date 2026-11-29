@@ -1,11 +1,11 @@
 <?php
 $base = 'https://kodepath.online';
-$path = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
-$canonical = $base . htmlspecialchars($path, ENT_QUOTES);
+$canonical = $base . '/';
 
 // img = background image for the card (set to null for a plain gradient). Swap in any image you like.
 $services = [
  ['Website Development','webservices.html','WordPress, Shopify and Wix sites that look sharp, load fast and turn visitors into customers.','img/art/card-web.jpg'],
+ ['SEO Services','seo-services.html','Technical SEO, content optimisation and search visibility for businesses.','img/art/card-seo.jpg'],
  ['Brand Identity','brandservices.html','Logo, colours, voice and guidelines that make your business instantly recognisable.','img/art/card-brand.jpg'],
  ['Content Writing','contentservices.html','Blog posts, web copy and marketing content written to rank and to persuade.','img/art/card-content.jpg'],
  ['Social Media Marketing','socialmediaservices.html','Content, community management and targeted ads that grow your audience and engagement.','img/art/card-social.jpg'],
@@ -21,7 +21,7 @@ $services = [
 $slides = [
  ['Website & Web App Development in Dubai','Fast, mobile-friendly websites, online shops and custom web apps for businesses in the UAE and USA.','img/art/hero-web.jpg','webservices.html','web development services'],
  ['Mobile App Development','Fast, intuitive iOS, Android and cross-platform apps your users will keep.','img/art/hero-mobile.jpg','mobileappdevelopmentservices.html','mobile app services'],
- ['SEO & Digital Marketing','Get found, attract the right traffic and turn it into sustainable growth.','img/art/hero-seo.jpg','socialmediaservices.html','SEO and marketing services'],
+ ['SEO & Digital Marketing','Get found, attract the right traffic and turn it into sustainable growth.','img/art/hero-seo.jpg','seo-services.html','SEO and marketing services'],
  ['IT Support','Network setup, maintenance and round-the-clock support that keeps you running.','img/art/hero-it.jpg','ITsupportservices.html','IT support services'],
  ['Brand Identity','A distinctive voice and look that your audience remembers.','img/art/hero-brand.jpg','brandservices.html','branding services'],
 ];
@@ -64,8 +64,8 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Web, Mobile App &amp; IT Services in Dubai &amp; USA | KodePath</title>
-<meta name="description" content="KodePath builds websites, mobile apps and custom PHP systems, and provides branding, SEO content, IT support and cybersecurity for small businesses in the UAE and USA.">
+<title>Web Development &amp; IT Services Dubai | KodePath</title>
+<meta name="description" content="KodePath builds websites, mobile apps and PHP systems, with SEO, branding and IT support for businesses in Dubai, the UAE and USA.">
 <meta name="keywords" content="web development Dubai, mobile app development, SEO services, digital marketing, brand identity, IT support, cybersecurity, PHP MySQL, KodePath">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0b1d33">
@@ -79,8 +79,8 @@ $e = fn($s) => htmlspecialchars($s, ENT_QUOTES);
 <link rel="alternate" hreflang="x-default" href="https://kodepath.online/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KodePath">
-<meta property="og:title" content="KodePath | Web, Mobile App, SEO &amp; IT Services in Dubai">
-<meta property="og:description" content="Websites, apps, SEO, branding and IT support that help your business grow.">
+<meta property="og:title" content="Web Development &amp; IT Services Dubai | KodePath">
+<meta property="og:description" content="KodePath builds websites, mobile apps and PHP systems, with SEO, branding and IT support for businesses in Dubai, the UAE and USA.">
 <meta property="og:url" content="<?= $canonical ?>">
 <meta property="og:image" content="<?= $base ?>/img/art/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -364,7 +364,7 @@ footer.main h3{color:#fff;font-size:1.05rem;margin-bottom:10px}footer.main a{col
  function go(k){s[i].classList.remove('on');dt[i].classList.remove('on');i=(k+s.length)%s.length;
   var x=s[i];if(x.dataset.bg){x.style.backgroundImage="url('"+x.dataset.bg+"')";delete x.dataset.bg}
   x.classList.add('on');dt[i].classList.add('on')}
- function play(){clearInterval(t);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(function(){go(i+1)},6000)}
+ function play(){clearInterval(t);/* Keep the hero stable; visitors can choose slides manually. */}
  dt.forEach(function(el,k){el.onclick=function(){go(k);play()}});play();
  // faq pages
  var fp=d.querySelectorAll('.fpage'),fd=d.querySelectorAll('.fdots button'),fi=0;
