@@ -13,6 +13,7 @@ try{$db=kp_db();$db->prepare('INSERT INTO enquiries(name,email,subject,message) 
 try {
     require __DIR__.'/vendor/autoload.php';
     $c=kp_config();
+    if(!empty($c['preview_mode']) && empty($c['preview_live_mail'])) respond(200,'success');
     $mail=new \PHPMailer\PHPMailer\PHPMailer(true);
     $mail->isSMTP(); $mail->Host=$c['smtp_host']; $mail->Port=(int)$c['smtp_port'];
     $mail->SMTPAuth=true; $mail->SMTPSecure=\PHPMailer\PHPMailer\PHPMailer::ENCRYPTION_SMTPS;
