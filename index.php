@@ -6,6 +6,7 @@ $canonical = $base . '/';
 $services = [
  ['Website Development','webservices.html','WordPress, Shopify and Wix sites that look sharp, load fast and turn visitors into customers.','img/art/card-web.jpg'],
  ['SEO Services','seo-services.html','Technical SEO, content optimisation and search visibility for businesses.','img/art/card-seo.jpg'],
+ ['Guest Posting & White-Label SEO','seo-services.html#publisher-outreach','Relevant publisher research, editorial outreach, content preparation and transparent campaign reporting.','img/art/card-seo.jpg'],
  ['Brand Identity','brandservices.html','Logo, colours, voice and guidelines that make your business instantly recognisable.','img/art/card-brand.jpg'],
  ['Content Writing','contentservices.html','Blog posts, web copy and marketing content written to rank and to persuade.','img/art/card-content.jpg'],
  ['Social Media Marketing','socialmediaservices.html','Content, community management and targeted ads that grow your audience and engagement.','img/art/card-social.jpg'],
